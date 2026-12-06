@@ -1,0 +1,44 @@
+# --- 秘密情報 ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+
+# --- 依存・ビルド成果物 ---
+node_modules/
+.next/
+dist/
+build/
+out/
+coverage/
+.turbo/
+.sst/
+cdk.out/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- ログ ---
+*.log
+npm-debug.log*
+
+# --- エディタ・OS ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Claude Code のローカル設定 ---
+.claude/settings.local.json
+CLAUDE.local.md

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rclone-hub</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.7; color: #1f2328; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .lead { color: #57606a; margin-top: 0; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #57606a; }
+  a { color: #0969da; }
+</style>
+</head>
+<body>
+<h1>rclone-hub</h1>
+<p class="lead">A personal backup configuration that uses rclone with Google Drive.</p>
+
+<h2>概要</h2>
+<p>rclone-hub は、個人が自宅のサーバーのバックアップを、自分自身の Google ドライブに保存するための設定です。オープンソースのツール <a href="https://rclone.org/">rclone</a> と <a href="https://restic.net/">restic</a> を使います。一般向けのサービスではなく、作成者本人だけが使います。</p>
+
+<h2>Google ドライブで行うこと</h2>
+<ul>
+  <li>使う権限は <code>https://www.googleapis.com/auth/drive.file</code> だけです。このアプリが作成したファイルにしかアクセスできず、ドライブ内のほかのファイルは読みません。</li>
+  <li>保存するデータは、restic によって暗号化されたバックアップです。</li>
+  <li>データは本人の Google ドライブにだけ保存され、ほかの場所に送ったり、第三者に渡したりしません。</li>
+</ul>
+
+<h2>Overview (English)</h2>
+<p>rclone-hub is a personal, non-commercial setup that stores encrypted backups of a home server in the owner's own Google Drive, using rclone and restic. It requests only the <code>drive.file</code> scope, so it can access only the files it creates. It is not offered to other users.</p>
+
+<footer>
+  <a href="privacy.html">プライバシーポリシー / Privacy Policy</a>
+</footer>
+</body>
+</html>
