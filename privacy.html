@@ -14,20 +14,22 @@
 </head>
 <body>
 <h1>プライバシーポリシー</h1>
-<p>最終更新日：2026-12-06</p>
+<p>最終更新日：2026-12-06（健康データの読み取りを追記）</p>
 
 <h2>対象</h2>
 <p>このポリシーは、Google OAuth アプリ「rclone-hub」に適用されます。rclone-hub は作成者本人が、自分のサーバーのバックアップを自分の Google ドライブに保存するためだけに使う、非商用の設定です。</p>
 
 <h2>アクセスするデータ</h2>
 <ul>
-  <li>Google の権限 <code>drive.file</code> だけを使い、このアプリが作成したファイルにのみアクセスします。</li>
-  <li>Google ドライブのほかのファイル、連絡先、メールなどにはアクセスしません。</li>
+  <li>バックアップには Google の権限 <code>drive.file</code> を使い、このアプリが作成したファイルにのみアクセスします。</li>
+  <li>作成者本人の健康データを自宅のサーバーに取り込むため、権限 <code>drive.readonly</code> を使い、本人が Health Sync アプリで自分のドライブに書き出したフォルダだけを読みます。ドライブのファイルを変更・削除することはありません。</li>
+  <li>連絡先、メールなどにはアクセスしません。</li>
 </ul>
 
 <h2>データの使い方</h2>
 <ul>
   <li>Google ドライブに保存するのは、restic で暗号化したバックアップだけです。</li>
+  <li>読み取った健康データは、作成者本人のサーバーにだけ保存し、外部のサービスや AI に送りません。</li>
   <li>データを収集・分析・販売・広告に使うことはありません。</li>
   <li>データを第三者に提供・共有しません。</li>
   <li>Google の認証情報（トークン）は、作成者本人が管理するサーバーの中にだけ保存します。</li>
@@ -40,7 +42,7 @@
 <p>アクセスは、Google アカウントの「サードパーティ製のアプリとサービス」からいつでも取り消せます。保存したバックアップは、Google ドライブから削除できます。</p>
 
 <h2>Privacy Policy (English)</h2>
-<p>rclone-hub is a personal, non-commercial setup used only by its owner to store encrypted backups in the owner's own Google Drive. It uses only the <code>drive.file</code> scope and accesses only files it creates. No data is collected, analyzed, sold, used for advertising, or shared with third parties. OAuth tokens are stored only on a server controlled by the owner. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Access can be revoked at any time from the Google Account's third-party apps settings.</p>
+<p>rclone-hub is a personal, non-commercial setup used only by its owner to store encrypted backups in the owner's own Google Drive. It uses the <code>drive.file</code> scope for backups, accessing only files it creates, and the <code>drive.readonly</code> scope only to read the folder where the owner exports their own health data with the Health Sync app; it never modifies or deletes Drive files. Health data read this way is stored only on the owner's server and is not sent to other services or AI. No data is collected, analyzed, sold, used for advertising, or shared with third parties. OAuth tokens are stored only on a server controlled by the owner. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Access can be revoked at any time from the Google Account's third-party apps settings.</p>
 
 <h2>お問い合わせ / Contact</h2>
 <p><a href="https://github.com/Shosei-Personal/rclone-hub-pages/issues">GitHub Issues</a></p>

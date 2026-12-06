@@ -22,13 +22,14 @@
 
 <h2>Google ドライブで行うこと</h2>
 <ul>
-  <li>使う権限は <code>https://www.googleapis.com/auth/drive.file</code> だけです。このアプリが作成したファイルにしかアクセスできず、ドライブ内のほかのファイルは読みません。</li>
+  <li>バックアップに使う権限は <code>https://www.googleapis.com/auth/drive.file</code> です。このアプリが作成したファイルにしかアクセスできません。</li>
+  <li>本人の健康データを自宅のサーバーに取り込むため、<code>https://www.googleapis.com/auth/drive.readonly</code> で、本人が Health Sync アプリで書き出したフォルダだけを読みます。ドライブのファイルを変更・削除しません。</li>
   <li>保存するデータは、restic によって暗号化されたバックアップです。</li>
   <li>データは本人の Google ドライブにだけ保存され、ほかの場所に送ったり、第三者に渡したりしません。</li>
 </ul>
 
 <h2>Overview (English)</h2>
-<p>rclone-hub is a personal, non-commercial setup that stores encrypted backups of a home server in the owner's own Google Drive, using rclone and restic. It requests only the <code>drive.file</code> scope, so it can access only the files it creates. It is not offered to other users.</p>
+<p>rclone-hub is a personal, non-commercial setup that stores encrypted backups of a home server in the owner's own Google Drive, using rclone and restic. It uses the <code>drive.file</code> scope for backups and the read-only <code>drive.readonly</code> scope to read the owner's own health-data export folder (written by the Health Sync app). It never modifies or deletes Drive files and is not offered to other users.</p>
 
 <footer>
   <a href="privacy.html">プライバシーポリシー / Privacy Policy</a>
